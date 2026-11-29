@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&family=Martian+Mono:wght@300;400&family=Newsreader:ital,opsz,wght@0,6..72,200;0,6..72,300;0,6..72,400;1,6..72,200;1,6..72,300;1,6..72,400&display=swap">
 <style>
-/* Layout: a bound exposé of twelve A4-landscape sheets, alternating "void" (black/gold) and "paper" (warm stone) folios.
+/* Layout: a bound exposé of thirteen A4-landscape sheets, alternating "void" (black/gold) and "paper" (warm stone) folios.
    All sizes inside a sheet use --u = 1/1000 of the sheet width, so screen and print render identically. */
 :root{
   --void:#050506; --ink:#0C0D0F; --ink-2:#141518; --chalk:#ECEDEE; --steel:#9CA2AA; --edge-d:rgba(236,237,238,.13);
@@ -264,6 +264,44 @@ h2{font-size:calc(var(--u)*62)}
 .doc-band span{font-family:var(--mono);font-size:calc(var(--u)*7);letter-spacing:.16em;text-transform:uppercase;color:var(--g-ink)}
 .doc-band p{font-size:calc(var(--u)*12.2);color:#3D3C37;line-height:1.5}
 
+/* ---------- Neue Mandate ---------- */
+.mand-live{gap:calc(var(--u)*10)}
+.mand-live::before{display:none}
+.mand-live i{width:calc(var(--u)*7);height:calc(var(--u)*7);border-radius:50%;background:var(--g2);box-shadow:0 0 0 calc(var(--u)*4) rgba(184,145,42,.18)}
+.mand-top{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:calc(var(--u)*56);align-items:end}
+.mand-h{font-size:calc(var(--u)*78);line-height:1.03;margin-top:calc(var(--u)*20)}
+.mand-h span{display:block}
+.mand-sub{margin-top:calc(var(--u)*22);font-family:var(--disp);font-style:italic;font-weight:300;font-size:calc(var(--u)*22);line-height:1.35}
+.mand-facts{display:flex;flex-direction:column;gap:calc(var(--u)*22);padding-bottom:calc(var(--u)*6)}
+.mand-facts>div{border-top:1px solid var(--edge-l);padding-top:calc(var(--u)*14)}
+.mand-facts strong{display:block;font-family:var(--disp);font-weight:200;font-size:calc(var(--u)*46);line-height:1.05;letter-spacing:-.02em;white-space:nowrap}
+.mand-facts strong small{font-size:.4em;letter-spacing:0;color:var(--g-ink);margin-left:.2em}
+.mand-facts span{display:block;margin-top:calc(var(--u)*8);font-family:var(--mono);font-size:calc(var(--u)*7.6);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.mand-list{list-style:none;margin:auto 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--edge-l)}
+.mand-list li{display:flex;flex-direction:column;gap:calc(var(--u)*6);padding:calc(var(--u)*18) calc(var(--u)*24) calc(var(--u)*6) 0}
+.mand-list li+li{padding-left:calc(var(--u)*24);border-left:1px solid var(--edge-l)}
+.mand-list b{font-family:var(--mono);font-weight:400;font-size:calc(var(--u)*9);letter-spacing:.14em;color:var(--g-ink)}
+.mand-list h3{font-size:calc(var(--u)*24);font-weight:300}
+.mand-list p{margin:0;font-size:calc(var(--u)*11.8);line-height:1.5;color:var(--muted)}
+.mand-band{display:flex;justify-content:space-between;align-items:center;gap:calc(var(--u)*20);margin-top:calc(var(--u)*22);padding:calc(var(--u)*20) calc(var(--u)*28);background:var(--void);color:var(--chalk);text-decoration:none;border-left:calc(var(--u)*3) solid var(--g2)}
+.mand-band-h{font-family:var(--disp);font-weight:300;font-size:calc(var(--u)*26);line-height:1.15}
+.mand-band-m{font-family:var(--mono);font-size:calc(var(--u)*9);letter-spacing:.14em;color:var(--g3);white-space:nowrap}
+@media screen and (max-width:760px){
+  .mand-top,.mand-list{grid-template-columns:1fr;gap:26px}
+  .mand-list{gap:0;margin-top:28px}
+  .mand-list li{padding:18px 0}
+  .mand-list li+li{padding-left:0;border-left:0;border-top:1px solid var(--edge-l)}
+  .mand-h{font-size:38px}
+  .mand-sub{font-size:20px}
+  .mand-list p{font-size:14px}
+  .mand-facts strong{font-size:38px}
+  .mand-band{flex-direction:column;align-items:flex-start;padding:20px}
+  .mand-band-h{font-size:24px}
+  .mand-band-m{font-size:11px;white-space:normal}
+}
+
+@media print{.mand-h{font-size:calc(var(--u)*68)}.mand-top{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}}
+
 /* ---------- small screens: sheets become free-flowing panels ---------- */
 @media screen and (max-width:760px){
   h2,.split h2,.docs h2,.h2-tight{font-size:36px}
@@ -420,7 +458,7 @@ body{padding-top:84px}
       </div>
     </div>
   </div>
-  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">02 / 12</b></div>
+  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">02 / 13</b></div>
 </section>
 
 <!-- 03 · AUSGANGSLAGE -->
@@ -457,7 +495,7 @@ body{padding-top:84px}
       </div>
     </div>
   </div>
-  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">03 / 12</b></div>
+  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">03 / 13</b></div>
 </section>
 
 <!-- 04 · KAPITALSTRUKTUR -->
@@ -485,7 +523,7 @@ body{padding-top:84px}
       </div>
     </div>
   </div>
-  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">04 / 12</b></div>
+  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">04 / 13</b></div>
 </section>
 
 <!-- 05 · FINANZIERUNGSFORMEN -->
@@ -527,7 +565,7 @@ body{padding-top:84px}
       </div>
     </div>
   </div>
-  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">05 / 12</b></div>
+  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">05 / 13</b></div>
 </section>
 
 <!-- 06 · KAPITALGEBER -->
@@ -549,7 +587,7 @@ body{padding-top:84px}
       <div class="funder"><span class="mono">05</span><h3>International investors</h3><p>Family offices and private investors worldwide, from Europe and the USA to the Gulf region, with access built over years.</p><div class="for"><b>Best for</b>Large projects, hotels, infrastructure</div></div>
     </div>
   </div>
-  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">06 / 12</b></div>
+  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">06 / 13</b></div>
 </section>
 
 <!-- 07 · TRANSAKTIONEN -->
@@ -577,7 +615,7 @@ body{padding-top:84px}
       </div>
     </div>
   </div>
-  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">07 / 12</b></div>
+  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">07 / 13</b></div>
 </section>
 
 <!-- 08 · SEKTOREN -->
@@ -598,7 +636,7 @@ body{padding-top:84px}
       <div class="reg-list"><span>Germany</span><span>Europe</span><span>USA</span><span>Gulf region</span><span>Asia</span><span>Africa</span><span>Latin America</span></div>
     </div>
   </div>
-  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">08 / 12</b></div>
+  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">08 / 13</b></div>
 </section>
 
 <!-- 09 · ABLAUF -->
@@ -621,7 +659,7 @@ body{padding-top:84px}
       <div><span>Clarity</span><p>If a venture does not fit, we tell you early and explain why.</p></div>
     </div>
   </div>
-  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">09 / 12</b></div>
+  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">09 / 13</b></div>
 </section>
 
 <!-- 10 · UNTERLAGEN -->
@@ -664,7 +702,7 @@ body{padding-top:84px}
       <div><span>Format</span><p>PDF, Excel or data room. We work with what you already have.</p></div>
     </div>
   </div>
-  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">10 / 12</b></div>
+  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">10 / 13</b></div>
 </section>
 
 <!-- 11 · WARUM AUREON -->
@@ -682,10 +720,30 @@ body{padding-top:84px}
       <div class="why-item"><span class="k">To the end.</span><h3>With you to closing</h3><p>We stay until the capital flows, through due diligence, negotiations and contracts.</p></div>
     </div>
   </div>
-  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">11 / 12</b></div>
+  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">11 / 13</b></div>
 </section>
 
-<!-- 12 · KONTAKT -->
+<!-- 12 · NEUE MANDATE -->
+<section class="sheet light mand" aria-label="New mandates">
+  <div class="sheet-body">
+    <div class="mand-top">
+      <div>
+        <div class="eyebrow mand-live"><i></i>Open for new mandates</div>
+        <h2 class="mand-h"><span>Infrastructure.</span><span><em class="g">Special situations.</em></span><span>Private equity.</span></h2>
+        <p class="mand-sub">Where other funders walk away, our work begins.</p>
+      </div>
+      <div class="mand-facts">
+<div><strong class="num">4 to 600<small>EUR m</small></strong><span>Volume per mandate</span></div>
+<div><strong>Worldwide</strong><span>Europe · Africa · Asia · Americas</span></div>
+</div>
+    </div>
+    <ol class="mand-list"><li><b>01</b><h3>Infrastructure</h3><p>Energy, transport, utilities and data centres.</p></li><li><b>02</b><h3>Special situations</h3><p>The case your bank turned down: bridge, restructuring and cross-border ventures.</p></li><li><b>03</b><h3>Private equity</h3><p>Equity partners for owners who want to raise capital.</p></li></ol>
+    <a class="mand-band" href="mailto:info@aureon-trading.com?subject=New%20mandate"><span class="mand-band-h">Send us your case.</span><span class="mand-band-m">info@aureon-trading.com <span aria-hidden="true">→</span></span></a>
+  </div>
+  <div class="folio"><span>Aureon · Capital &amp; Financing</span><span class="mid">Confidential</span><b class="num">12 / 13</b></div>
+</section>
+
+<!-- 13 · KONTAKT -->
 <section class="sheet contact dark" aria-label="Contact">
   <div class="sheet-body">
     <div class="cover-top">
@@ -707,7 +765,7 @@ body{padding-top:84px}
     </div>
     <p class="disclaimer">Aureon makes introductions to funders and supports the preparation and structuring of financing ventures. Aureon is not a credit institution and does not provide legal, tax or investment advice. Financing decisions rest solely with the respective funders. The transactions shown are anonymised and come from the network Aureon works with. Capital structure figures are illustrative guide values. This document is for information only, is confidential and does not constitute an offer. As of November 2026.</p>
   </div>
-  <div class="folio"><span>© 2026 Aureon Trading and Consulting</span><span class="mid">Confidential</span><b class="num">12 / 12</b></div>
+  <div class="folio"><span>© 2026 Aureon Trading and Consulting</span><span class="mid">Confidential</span><b class="num">13 / 13</b></div>
 </section>
 
 </main>
