@@ -1,0 +1,5 @@
+# robots.txt for aureon-trading.com
+User-agent: *
+Allow: /
+
+Sitemap: https://aureon-trading.com/sitemap.xml
